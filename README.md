@@ -1,78 +1,36 @@
-# Part 1: Frontend (React - Next.js)
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Objective
+## Getting Started
 
-Build a simple Todo List UI using **React (Next.js)** that connects to the provided Todo API.
+First, run the development server:
 
----
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-## Requirements
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-### 1) Display Todo List
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-- Fetch todos from the backend API
-- Render todos in a list view
-- Each todo item should display:
-  - `title`
-  - `status` (DONE / UNDONE)
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
----
+## Learn More
 
-### 2) Add Todo
+To learn more about Next.js, take a look at the following resources:
 
-- Provide an input field and an **Add** button
-- User can create a new todo
-- **Validation**
-  - title must not be empty
-  - show a simple error message if invalid
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
----
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-### 3) Update Todo Status
+## Deploy on Vercel
 
-- User can toggle a todo status:
-  - `UNDONE → DONE`
-  - `DONE → UNDONE`
-- Status should update via API and reflect immediately in UI
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
----
-
-### 4) Delete Todo
-
-- User can delete a todo item
-- Confirm dialog is optional
-
----
-
-### 5) Search by Text
-
-- Provide a search input
-- Filter todos by matching text in the title  
-  _(client-side filtering is acceptable)_
-
----
-
-## Optional (Bonus)
-
-### A) Limit Add Todo to 10 tasks per day
-
-- Maximum **10 todos per day**
-- If user exceeds the limit, show an error message
-- You may implement this rule either:
-  - on frontend only, or
-  - on both frontend + backend (recommended)
-
-### B) Search by Status
-
-- Add filter option:
-  - ALL / DONE / UNDONE
-
----
-
-## Notes
-
-- Clean and readable code is more important than perfect UI
-- If you run out of time, prioritize:
-  1. List todos
-  2. Add todo
-  3. Toggle status
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
