@@ -69,14 +69,6 @@ Build a simple Todo List UI using **React (Next.js)** that connects to the provi
 
 ---
 
-## UX Expectations (Simple)
-
-- Show **loading state** while fetching todos
-- Show **empty state** when there are no todos
-- Show **error state** if API request fails
-
----
-
 ## Notes
 
 - Clean and readable code is more important than perfect UI
